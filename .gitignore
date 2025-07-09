@@ -1,0 +1,25 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Hidden files
+.DS_Store
+
+# VS Code project files
+.vscode/
+
+# Environment files
+.env
+*.env
+
+# Python virtual environment
+.venv/
+
+# Ignore outputs or temp files
+*.log
+*.tmp
