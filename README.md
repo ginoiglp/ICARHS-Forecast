@@ -6,9 +6,9 @@ A Python-based implementation of classical time series forecasting and environme
 
 This repository contains the complete code and dataset used in the manuscript:
 
-> Iglesias, G.A. et al. (2025). *Water quality and forecasting using statistical models: Case study in the confluence of distinct rivers in the Ilo-Moquegua Basin*. Submitted to *Environmental Modelling & Software*.
+> Gino A. Iglesias-Portal, Franz N. García-Huazo, Brian J. Aponte-Morán, Paola Jorge-Montalvo, Lizardo Visitación-Figueroa (2025). *Water quality and forecasting using statistical models: Case study in the confluence of distinct rivers in the Ilo-Moquegua Basin*. Submitted to *Environmental Modelling & Software*.
 
-The study introduces **ICARHS**, a dual-index system that combines hydrochemical water quality assessment with classical statistical forecasts using Darts.
+This study evaluated the hydrochemistry and water quality of the Tumilaca River and its tributaries, the Huacanane and Coscore rivers in Peru, through the analysis of physicochemical parameters, metals, and organic matter from monitoring data (2017–2024), and applied the **ICARHS** index along with predictive models to assess and forecast water quality over time.
 
 ## 📁 Repository Structure
 
