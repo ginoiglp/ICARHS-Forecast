@@ -6,7 +6,7 @@ A Python-based implementation of classical time series forecasting and environme
 
 This repository contains the complete code and dataset used in the manuscript:
 
-> Iglesias, G.A. et al. (2025). *Classical time series forecasting to anticipate environmental degradation in river systems: A case study from southern Peru*. Submitted to *Environmental Modelling & Software*.
+> Iglesias, G.A. et al. (2025). *Water quality and forecasting using statistical models: Case study in the confluence of distinct rivers in the Ilo-Moquegua Basin*. Submitted to *Environmental Modelling & Software*.
 
 The study introduces **ICARHS**, a dual-index system that combines hydrochemical water quality assessment with classical statistical forecasts using Darts.
 
@@ -43,7 +43,7 @@ Key dependencies include:
 - `pandas`, `numpy`, `matplotlib`, `seaborn`
 - `factor-analyzer`, `adjustText`, `wqchartpy`
 
-Tested with **Python 3.10+**.
+Tested with **Python 3.11+**.
 
 ## 📊 Reproducibility
 
