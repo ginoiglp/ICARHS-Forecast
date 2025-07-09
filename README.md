@@ -6,7 +6,7 @@ A Python-based implementation of classical time series forecasting and environme
 
 This repository contains the complete code and dataset used in the manuscript:
 
-> Iglesias, G.A., García-Huazo, F.N., et al. (2025). *Classical time series forecasting to anticipate environmental degradation in river systems: A case study from southern Peru*. Submitted to *Environmental Modelling & Software*.
+> Iglesias, G.A. et al. (2025). *Classical time series forecasting to anticipate environmental degradation in river systems: A case study from southern Peru*. Submitted to *Environmental Modelling & Software*.
 
 The study introduces **ICARHS**, a dual-index system that combines hydrochemical water quality assessment with classical statistical forecasts using Darts.
 
@@ -18,10 +18,10 @@ ICARHS-Forecast/
 ├── notebooks/
 │   ├── 01-icarhs-index-evaluation.ipynb               # Calculates S1 and S2 indices
 │   ├── 02-hydrochemistry-analysis.ipynb               # Piper, Durov diagrams, PCA
-│   ├── 03-irrigation-suitability.ipynb                # FAO-based irrigation classification
-│   ├── 04-general-statistics.ipynb                    # Descriptive statistics
-│   ├── 05-station-statistics.ipynb                    # Station-based breakdown
-│   └── 06-timeseries-forecasting.ipynb                # ES, Theta, TBATS
+│   ├── 03-irrigation-suitability-assessment.ipynb                # FAO-based irrigation classification
+│   ├── 04-global-statistical-analysis.ipynb                    # Descriptive statistics
+│   ├── 05-stationwise-statistical-analysis.ipynb                    # Station-based breakdown
+│   └── 06-forecasting-models-icarhs.ipynb                # ES, Theta, TBATS
 ├── outputs/
 │   ├── figures/                                       # Generated plots
 │   └── reports/                                       # Generated CSVs
